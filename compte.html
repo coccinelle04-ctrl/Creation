@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creation Compte UCAD</title>
+    <style>
+       li{
+        color: red;
+       }
+      h4{
+        background-color: lightgray;
+        text-align: center;
+        padding: 20px;
+      }
+      button{
+        color: white;
+        padding: 5px;
+        border-radius: 4px;
+      }
+      .rgb button{
+        background-color: rgb(16, 154, 239);
+        border-color:rgb(16, 154, 239);
+        margin: 5px;    
+      }
+      .mag button{
+        background-color: rgb(17, 162, 17);
+        border-color: rgb(17, 162, 17);
+        margin left:  25px;
+      }
+      .fff button{
+        background-color: red;
+        border-color: red;
+        margin left: 25%;
+      }
+      div{
+        margin: 10px;
+        padding: 2px;
+      }
+      #creation{
+        margin-left: 20%;
+        margin-right: 20%;
+        border-radius: 10px;
+      }
+      input{
+        margin-left: 450px;
+        display: flex;
+        padding-right: 50px;
+      }
+      select{
+        margin-left: 450px;
+      }
+      label{
+        background-color: #f3f2f2;
+      }
+      .btn{
+      }
+    </style>
+</head>
+<body>
+    <fieldset id="creation">
+        <h4>Creation de votre compte d'acces</h4>
+        <ul type="circle plein">
+            <li><b>Tous les champs sont obligatoires</b></li>
+            <li><b>Le mot de passe doit contenir 8 caracteres minimum avec un melange de chiffres et de ettres.</b></li>
+        </ul>
+        <fieldset id="identifiant">
+          <div class="form_groupe">
+            <label for="type_identifiant">Type d'identifiant:</label>
+            <select id="type_identifiant" name="type_identifiant" required>
+                <option value="">Selectionnez le type D'identifiant</option>
+                <option value="">Numero carte d'etudiant</option>
+                <option value="">Numero table</option>
+                <option value="">CNI/Passeport</option>
+                <option value="">INE</option>
+            </select>    
+        </div>
+        <div class="form_groupe">
+            <label for="votre_identifiant">Votre Identifiant:</label>
+            <input type="text" name="identifiant" id="identifiant" placeholder="Votre Identifiant">
+        </div>
+        <div class="form_groupe">
+            <label for="nom">Nom:</label>
+            <input type="text" name="nom" id="nom" placeholder="Nom de Famille">
+        </div> 
+          <div class="form_groupe">
+            <label for="prenoms">Prenoms:</label>
+            <input type="text" name="prenoms" id="prenoms" placeholder="Prenoms">
+          </div>
+          <div class="form_groupe">
+           <label for="mot_de_passe">Mot de Passe:</label>
+           <input type="text" name="passtword" id="passtword" placeholder="Creer un Mot de Passe">
+          </div>
+          <div class="form_groupe">
+           <label for="comfirmer_mot_de_passe">Comfirmation du Mot de Passe:</label>
+           <input type="text" name="comfirmation" id="comfirmation" placeholder="Comfirmer Votre Mot de Passe">
+          </div>
+          <div class="form_groupe">
+            <label for="e_mail">E-mail Personnel:</label>
+            <input type="e_mail" name="e_mail" id="e-mail" placeholder="E-mail personnel">
+          </div>
+          <div class="form_groupe">
+            <label for="captcha">Captcha:</label>
+            <input type="captcha" name="captcha" id="captcha" placeholder="Saisissez les caracteres ci-dessous">
+          </div>
+          <div class="rgb"><button>Regenerer</button></div>
+    </fieldset>
+           <div class="mag"><button>Valider</button></div> 
+           <div class="fff"><button>Annuler</button></div>
+    </fieldset>       
+</body>
+</html>
